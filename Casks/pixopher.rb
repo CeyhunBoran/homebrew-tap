@@ -4,25 +4,25 @@ cask "pixopher" do
   zsh_completion "completions/pxo.zsh"
   fish_completion "completions/pxo.fish"
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "52ad03fa6f8d8b5386fc04287116459091331927eb007f8d1901a499c16fd344"
+      sha256 "b5792e3d5b99975605f396d77486a3f46be04d6b56f6a1d7d6595357f789d811"
       url "https://github.com/CeyhunBoran/pixopher/releases/download/v#{version}/pixopher_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "70def90f5938234171a1fb4d7865b1af1fe9cd61c2fb1d917b4d418e25faa065"
+      sha256 "85fb14d3e10982cd21ac5e93165687ff82f6e85360028999d2c23b9775676099"
       url "https://github.com/CeyhunBoran/pixopher/releases/download/v#{version}/pixopher_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fa67e8cc835d20f5ccc5edd84a0133c5c5f1796a0493d6c2787560121b1dbb36"
+      sha256 "7a502b7f012d7da8f7b07a70eec66f937a5268228f4642661d0d8a0fbfc2bb3d"
       url "https://github.com/CeyhunBoran/pixopher/releases/download/v#{version}/pixopher_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "258ac0d692424a376d003799614488a0e2ce07ed0facd692eee3a80a6adc81e7"
+      sha256 "8a12f0554bc217d7b7094f0c2c721f71597de2f498b2199ac053183d577015a1"
       url "https://github.com/CeyhunBoran/pixopher/releases/download/v#{version}/pixopher_#{version}_linux_amd64.tar.gz"
     end
   end
